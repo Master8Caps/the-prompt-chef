@@ -1,0 +1,120 @@
+.wrapper {
+  width: 100%;
+  max-width: 480px;
+}
+
+.centered {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.inputWrapper {
+  flex: 1;
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  background-color: white;
+  border: 1.5px solid var(--border);
+  color: var(--text-primary);
+  transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.08);
+}
+
+.dark .input {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: var(--dark-text);
+}
+
+.dark .input::placeholder {
+  color: var(--dark-text-muted);
+}
+
+.dark .input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15);
+}
+
+.submitBtn {
+  padding: 14px 24px;
+  background-color: var(--accent);
+  color: white;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+  transition: background-color var(--duration-fast) ease, transform var(--duration-fast) ease;
+  box-shadow: 0 1px 3px rgba(194, 65, 12, 0.2);
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.submitBtn:active {
+  transform: scale(0.97);
+}
+
+.microcopy {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.dark .microcopy {
+  color: var(--dark-text-muted);
+}
+
+/* Success state */
+.success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  background-color: var(--success-tint);
+  border-radius: var(--radius-md);
+  color: var(--success);
+  font-weight: 500;
+  animation: fadeInUp var(--duration-normal) var(--ease-out) forwards;
+}
+
+.dark .success {
+  background-color: rgba(77, 124, 15, 0.15);
+}
+
+.successIcon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 480px) {
+  .form {
+    flex-direction: column;
+  }
+
+  .submitBtn {
+    text-align: center;
+  }
+}

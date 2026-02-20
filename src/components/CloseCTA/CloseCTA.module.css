@@ -1,0 +1,31 @@
+.section {
+  padding: var(--section-pad-y) var(--section-pad-x);
+  background-color: var(--dark);
+  color: var(--dark-text);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.headline {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  color: var(--dark-text);
+  margin-bottom: 1.25rem;
+  white-space: pre-line;
+}
+
+.subheadline {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  color: var(--dark-text-muted);
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+}
+
+.emailWrapper {
+  display: flex;
+  justify-content: center;
+}
